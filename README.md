@@ -1,4 +1,8 @@
-![MONDARES, with each Muse studio album cover showing through the letters](assets/mondares.gif)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/mondares-light.gif">
+  <img src="assets/mondares-dark.gif" alt="MONDARES, with each Muse studio album cover showing through the letters">
+</picture>
+
 ## 
 
 <div align="center">
