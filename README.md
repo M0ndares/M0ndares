@@ -1,93 +1,111 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/mondares-light.gif">
   <img src="assets/mondares-dark.gif" alt="MONDARES, with each Muse studio album cover showing through the letters">
 </picture>
 
-## 
+## I build computer vision that ships, from dataset to deployed app.
 
-<div align="center">
+*Hello world!* I'm Osval, a Software Engineering student at the University of Colima 🇲🇽<br>
+Object detection, tracking and segmentation, wrapped in full-stack products. 🎸 2000s rock devotee.
 
-#### *Hello world!* I'm a software engineering student specializing in object detection, tracking, and segmentation. I am also proficient with Full-Stack development, so that my Computer Vision models are not just developed as projects, but as end-to-end solutions for real-life problems. *Welcome to my profile!*
+<a href="https://m0ndares.github.io/main.html"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/osval-valladares-966bb0371/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:m0nndares@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.instagram.com/0svalladares/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
-### 📍 Based in Colima, Mexico.
-### 🎸 **2000s rock** devotee.
-### 🛠️ My tech stack:
-
-</div>
-
-<br>
-
-<!-- TECH STACK (BADGES) -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="28"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="28"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" height="28"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" height="28"/>
-  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle" height="28"/>
-  <br>
-<img src="https://img.shields.io/badge/Ultralytics-111111?style=for-the-badge&logo=yolo&logoColor=white" alt="Ultralytics" height="28"/>
-  <img src="https://img.shields.io/badge/MediaPipe-00796B?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" height="28"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" height="28"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" height="28"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" height="28"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Pytorch" height="28"/>
 </div>
 
 <br>
 
 <!-- FEATURED PROJECTS -->
-<div align="center">
-
-## 🧭 Featured Projects
+<h2 align="center">🧭 Featured projects</h2>
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <h4>📌 Da Repo, my bastion</h4>
-      <p>Every project I've been part of.</p>
-      <a href="https://m0ndares.github.io/main.html">
-        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-      </a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/M0ndares/dactilologiaMexicana"><img src="assets/demos/dactimex.gif" width="100%" alt="Dactimex spelling HOLA from hand signs on a webcam"/></a>
+      <h3>🤟 Dactimex</h3>
+      <p>Reads the Mexican Sign Language alphabet live from your webcam: 27 letters plus 2 extra signs.</p>
+      <p><sub>TensorFlow Lite · MediaPipe · OpenCV · Flask</sub></p>
+      <p><a href="https://m0ndares.github.io/dactilologiaMexicana/html.html"><b>Live demo</b></a> · <a href="https://github.com/M0ndares/dactilologiaMexicana">Code</a></p>
     </td>
-    <td width="50%" align="center">
-      <h4>📌 Spatula, my latest project</h4>
-      <p>Capture, choose, cook: AI-powered chef.</p>
-      <a href="https://github.com/M0ndares/spatula">
-        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-      </a>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/M0ndares/futbot"><img src="assets/demos/futbot.gif" width="100%" alt="Robot soccer match with tracked robots, ball trail and a live heatmap"/></a>
+      <h3>🤖 Copa FutBot</h3>
+      <p>Tracks robot soccer matches, maps every player onto a 2D field, and flags collisions.</p>
+      <p><sub>YOLOv8 · SAM 3 · Supervision · OpenCV</sub></p>
+      <p><a href="https://github.com/M0ndares/futbot">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/M0ndares/WasteIt"><img src="assets/demos/wasteit.gif" width="100%" alt="WasteIt classifying a bottle as plastic and a pineapple as organic"/></a>
+      <h3>♻️ WasteIt</h3>
+      <p>Point a camera at your trash and it tells you which of 10 material types it is.</p>
+      <p><sub>EfficientNetB2 · SAM 3 · TensorFlow Lite · Flask</sub></p>
+      <p><a href="https://m0ndares.github.io/WasteIt/src/html.html"><b>Live demo</b></a> · <a href="https://github.com/M0ndares/WasteIt">Code</a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/M0ndares/spatula"><img src="assets/demos/spatula.gif" width="100%" alt="Spatula listing ingredients from a photo and suggesting recipes"/></a>
+      <h3>🍳 Spatula</h3>
+      <p>Capture, choose, cook: turns a photo of your ingredients into step-by-step recipes.</p>
+      <p><sub>Next.js · React · PostgreSQL · Drizzle · Groq</sub></p>
+      <p><a href="https://spatula-taupe.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/M0ndares/spatula">Code</a></p>
     </td>
   </tr>
 </table>
 
+<p align="center"><sub>⏳ Dactimex and WasteIt run on free servers, so the first prediction can take about a minute.</sub></p>
+
+<br>
+
+<!-- DATASET -->
+<div align="center">
+
+## 📚 Open dataset
+
+### ~100,000 photos of the Mexican Sign Language alphabet
+
+I shot, curated and published the data behind Dactimex. It has been downloaded 500+ times.
+
+<a href="https://www.kaggle.com/datasets/osvalmontesinos/lengua-de-seas-mexicana-100000-fotos"><img src="https://img.shields.io/badge/Get_it_on_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Get the dataset on Kaggle"/></a>
+
 </div>
 
 <br>
 
-<!-- STATS -->
+<!-- TECH STACK -->
 <div align="center">
 
-## 📊 GitHub Stats
+## 🛠️ Tech stack
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=M0ndares&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" height="160"/>  
-  <img src="https://streak-stats.demolab.com?user=M0ndares&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160" />
-</p>
-</div>
+**Computer vision**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
+<img src="https://img.shields.io/badge/Ultralytics-111111?style=for-the-badge&logo=yolo&logoColor=white" alt="Ultralytics"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/MediaPipe-00796B?style=for-the-badge&logo=mediapipe&logoColor=white" alt="MediaPipe"/>
 
+**Full-stack**<br>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
 
-
-<div align="center">
+**Data**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" alt="Drizzle"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 
 <br>
 
-## 🤝 Let's connect!
-<a href="https://www.linkedin.com/in/osval-valladares-966bb0371/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:m0nndares@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.instagram.com/0svalladares/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=M0ndares&theme=default&hide_border=true&background=00000000">
+  <img src="https://streak-stats.demolab.com?user=M0ndares&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub contribution streak"/>
+</picture>
+
 </div>
