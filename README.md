@@ -1,4 +1,4 @@
-![mygif](https://github.com/user-attachments/assets/c7f2c10a-baf0-4f7b-8fcb-1104a4397b6b)
+![MONDARES, with each Muse studio album cover showing through the letters](assets/mondares.gif)
 ## 
 
 <div align="center">
@@ -66,7 +66,7 @@
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=M0ndares&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook" alt="Top Languages" height="160"/>  
-  <img src="https://streak-stats.demolab.com?user=M0ndares&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=M0ndares&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160" />
 </p>
 </div>
 
@@ -84,6 +84,6 @@
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://www.instagram.com/0svalladares/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 </div>
